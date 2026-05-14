@@ -1,0 +1,90 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+main {
+    text-align: center;
+    max-width: 650px;
+    padding: 20px;
+    border: 4px solid #ffffff;
+    background-color: #111111;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+/* Cores específicas de Undertale para Erro e Sucesso */
+.texto-erro {
+    color: #ff3333; /* Vermelho cor do dano / Soul */
+    font-weight: bold;
+}
+
+.texto-sucesso {
+    color: #ffff33; /* Amarelo dos pontos de salvamento/determinação */
+    font-weight: bold;
+}
+
+img {
+    width: 40%;
+    max-width: 100%;
+    border: 2px solid #ffffff;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+}
+
+.btn-proximo {
+    background-color: #000000;
+    color: white;
+    border: 2px solid #ffffff;
+    padding: 12px 24px;
+    margin: 10px;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.95rem;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-proximo:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.btn-proximo {
+    background-color: #1a0933; /* Roxo escuro de fundo */
+    color: #ffffff;
+    border: 2px solid #8a2be2; /* Borda roxa vibrante */
+    padding: 12px 24px;
+    margin: 10px;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    box-shadow: 0 0 5px #8a2be2; /* Brilho roxo discreto */
+    transition: all 0.3s ease;
+}
+
+/* Efeito quando passa o mouse por cima (Hover) */
+.btn-proximo:hover {
+    background-color: #00d2ff; /* Muda o fundo para azul neon */
+    color: #000000; /* Texto fica preto para dar contraste */
+    border-color: #00d2ff; /* Borda acompanha o azul */
+    box-shadow: 0 0 15px #00d2ff; /* Brilho azul neon intenso */
+    transform: scale(1.05); /* Botão cresce levemente */
+}

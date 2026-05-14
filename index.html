@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undertale: Escape do Subsolo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <!-- Passo 0: Início -->
+        <div class="passo ativo" id="passo-0">
+            <img src="img/cenario-passo0.png.webp" alt="A Queda">
+            <p>Após cair no monte Ebott, você acorda em uma cama de flores douradas dentro de uma masmorra escura. Determinação queima em seu peito. Há dois caminhos à frente.</p>
+            <button class="btn-proximo" data-proximo="1">Seguir pelo corredor iluminado</button>
+            <button class="btn-proximo" data-proximo="2">Entrar nas Ruínas sombrias</button>
+        </div>
+
+        <!-- ROTA CORREDOR ILUMINADO (Caminho Flowey / Limbo) -->
+        <div class="passo" id="passo-1">
+            <img src="img/images.png" alt="O Encontro">
+            <p>Uma pequena flor sorridente surge do chão. "Olá! Eu sou Flowey!", diz ela com uma voz amigável. Ela oferece "pétalas da amizade". O que você faz?</p>
+            <button class="btn-proximo" data-proximo="11">Aceitar as pétalas sorrindo</button>
+            <button class="btn-proximo" data-proximo="3">Desviar e correr dela</button>
+        </div>
+
+        <!-- GAME OVER 1: FLOWEY -->
+        <div class="passo" id="passo-11">
+            <img src="img/images (1).png" alt="Ataque da Flowey">
+            <p class="texto-erro">💔 GAME OVER! O rosto de Flowey se deforma em uma expressão maligna. As pétalas eram balas que destroem sua ALMA instantaneamente. "Neste mundo, é MATAR ou MORRER!"</p>
+            <button class="btn-proximo" data-proximo="0">Tentar Novamente</button>
+        </div>
+
+        <div class="passo" id="passo-3">
+            <p>Você consegue esquivar de Flowey e corre até uma ponte de madeira suspensa sobre um abismo completamente escuro. A ponte parece muito velha.</p>
+            <button class="btn-proximo" data-proximo="12">Atravessar correndo</button>
+            <button class="btn-proximo" data-proximo="4">Procurar um caminho seguro pelas bordas</button>
+        </div>
+
+        <!-- GAME OVER 2: LIMBO INFINITO -->
+        <div class="passo" id="passo-12">
+                <img src="img/was-it-ever-explained-why-our-soul-shatters-after-death-but-v0-4iw8682qdmz71.webp" alt="Queda no Abismo">
+            <p class="texto-erro">💔 GAME OVER! As tábuas da ponte quebram. Você despenca no abismo e percebe que ele não tem fim. Você ficará caindo no limbo infinito para sempre.</p>
+            <button class="btn-proximo" data-proximo="0">Tentar Novamente</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <p>Escondido nas bordas, você acha um botão de pedra que ativa uma passagem secreta até o miolo das masmorras, desviando do perigo.</p>
+            <button class="btn-proximo" data-proximo="7">Seguir em frente</button>
+        </div>
+
+        <!-- ROTA RUÍNAS (Caminho Toriel / Asgore) -->
+        <div class="passo" id="passo-2">
+            <p>Nas Ruínas, você encontra marcas de uma criatura gentil que deixou torta de canela e caranguejo para trás. Mas a saída do local está trancada por quebra-cabeças.</p>
+            <button class="btn-proximo" data-proximo="5">Resolver o quebra-cabeça dos interruptores</button>
+            <button class="btn-proximo" data-proximo="6">Forçar a passagem secreta no chão</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <img src="img/download.png" alt="Sala do Trono">
+            <p>Os interruptores abrem um longo corredor cinzento que leva diretamente à Sala do Trono do Rei dos Monstros.</p>
+            <button class="btn-proximo" data-proximo="9">Entrar na Sala do Trono</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>A fenda no chão faz você escorregar até a fábrica de energia das masmorras. Um elevador antigo está ligado.</p>
+            <button class="btn-proximo" data-proximo="9">Subir pelo elevador</button>
+        </div>
+
+        <!-- ENCONTRO COM ASGORE -->
+        <div class="passo" id="passo-9">
+            <img src="img/Asgore-Theme-Undertale-Best-Online-Piano-Keyboard-Virtual-Piano.webp" alt="Asgore surge">
+            <p>O Rei Asgore surge empunhando seu tridente vermelho flamejante. Ele diz que precisa da sua ALMA humana para quebrar a barreira. Como agir?</p>
+            <button class="btn-proximo" data-proximo="13">Lutar contra o Rei</button>
+            <button class="btn-proximo" data-proximo="7">Piedade (Poupar Asgore e conversar)</button>
+        </div>
+
+        <!-- GAME OVER 3: ELIMINADO POR ASGORE -->
+        <div class="passo" id="passo-13">
+            <img src="img/download (1).png" alt="Asgore ataca">
+            <p class="texto-erro">💔 GAME OVER! Seus ataques não surgem efeito contra a armadura pesada. Asgore golpeia forte com o tridente. Sua ALMA se estilhaça em pedaços. Permaneça determinado!</p>
+            <button class="btn-proximo" data-proximo="0">Tentar Novamente</button>
+        </div>
+
+        <!-- FINAIS E CONCLUSÃO -->
+        <div class="passo" id="passo-7">
+            <p>Sua atitude pacífica ou sua rota inteligente te levam direto à Barreira mágica que divide os mundos. Ela está enfraquecida!</p>
+            <button class="btn-proximo" data-proximo="10">Atravessar a Barreira</button>
+        </div>
+
+        <div class="passo" id="passo-10">
+            <img src="img/Surface_location.webp" alt="A Saída">
+            <p class="texto-sucesso">🌟 PARABÉNS! Você cruzou o portal e encontrou a saída das masmorras. O sol brilha no horizonte da superfície. Você está livre e sua determinação salvou o dia! CREDITOS AO JOGO: UNDERTALE. OBRIGADO POR JOGAR!    Fim...?</p>
+            <button class="btn-proximo" data-proximo="0">Reiniciar Universo</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
